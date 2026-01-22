@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>100</order>
+        <role display_value="x_1121721_social_0.social_manager" name="x_1121721_social_0.social_manager">4eef6e9a83aa72106c97b5dfeeaad37f</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-22 12:13:46</sys_created_on>
+        <sys_id>d510f2da83aa72106c97b5dfeeaad31a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>4eef6e9a83aa72106c97b5dfeeaad37f</sys_name>
+        <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_update_name>sys_embedded_help_role_d510f2da83aa72106c97b5dfeeaad31a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-22 12:13:46</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

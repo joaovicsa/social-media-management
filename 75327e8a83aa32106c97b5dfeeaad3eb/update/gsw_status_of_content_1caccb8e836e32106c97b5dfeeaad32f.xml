@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="gsw_status_of_content">
+    <gsw_status_of_content action="INSERT_OR_UPDATE">
+        <best_practice_allowed_ever>0</best_practice_allowed_ever>
+        <checksum>OoMugcxt/CTQCYy7XAAnDFQIFuI=</checksum>
+        <content display_value="Welcome to App Engine Guided Setup​">f0498644070c4210909ac41f0ad300ce</content>
+        <effective_weight>1</effective_weight>
+        <more_info_visited>false</more_info_visited>
+        <previous_status>0</previous_status>
+        <progress>100</progress>
+        <related_log_entry display_value="2026-01-21 11:40:08">1eac8f8e836e32106c97b5dfeeaad38e</related_log_entry>
+        <status>2</status>
+        <sys_class_name>gsw_status_of_content</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-21 19:40:00</sys_created_on>
+        <sys_id>1caccb8e836e32106c97b5dfeeaad32f</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>2</sys_name>
+        <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_update_name>gsw_status_of_content_1caccb8e836e32106c97b5dfeeaad32f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-21 19:40:08</sys_updated_on>
+    </gsw_status_of_content>
+</record_update>

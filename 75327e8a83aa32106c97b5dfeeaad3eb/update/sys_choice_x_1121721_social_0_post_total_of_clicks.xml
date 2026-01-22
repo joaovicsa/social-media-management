@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="total_of_clicks" table="x_1121721_social_0_post" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>total_of_clicks</element>
+            <name>x_1121721_social_0_post</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-21 19:05:26</sys_created_on>
+            <sys_id>79b4c38e832e32106c97b5dfeeaad305</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>total_of_clicks</sys_name>
+            <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+            <sys_update_name>sys_choice_x_1121721_social_0_post_total_of_clicks</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-21 19:05:26</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>total_of_clicks</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>-500</label>
+            <language>en</language>
+            <name>x_1121721_social_0_post</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-21 19:05:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>71b4c38e832e32106c97b5dfeeaad305</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-21 19:05:26</sys_updated_on>
+            <value>500</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>total_of_clicks</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>500 to 1000</label>
+            <language>en</language>
+            <name>x_1121721_social_0_post</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-21 19:05:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3db4c38e832e32106c97b5dfeeaad307</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-21 19:05:26</sys_updated_on>
+            <value>to_1000</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>total_of_clicks</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>1000 to 5000</label>
+            <language>en</language>
+            <name>x_1121721_social_0_post</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-21 19:05:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b1b4c38e832e32106c97b5dfeeaad309</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-21 19:05:26</sys_updated_on>
+            <value>to_5000</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>total_of_clicks</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>5000</label>
+            <language>en</language>
+            <name>x_1121721_social_0_post</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-21 19:05:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>39b4c38e832e32106c97b5dfeeaad30a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-21 19:05:26</sys_updated_on>
+            <value>5000</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>
