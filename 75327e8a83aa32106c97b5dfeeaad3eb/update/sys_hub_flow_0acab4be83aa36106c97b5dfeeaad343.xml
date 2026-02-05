@@ -1,0 +1,647 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description>Automation steps for Post creation and analysis</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>post_manager</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Post Record","reference":"x_1121721_social_0_post","reference_display":"Post","type":"reference","base_type":"reference","usedInstances":{"1ea16959-b725-400a-9e66-00c9f8746682":["record"],"6394a16d-0f03-49ea-abe3-5295f5490611":["record"],"5187458a-6238-4cf1-a3b1-4661d8113cf0":["record"],"31863b7a-49bc-40be-9978-418c68e05a1a":["ah_subject"],"4deae60d-c475-47bf-8aec-204000b6cbf3":["record"]},"attributes":{}},{"name":"5187458a-6238-4cf1-a3b1-4661d8113cf0.record","label":"2 - Update Record➛Post Record","reference":"x_1121721_social_0_post","reference_display":"Post Record","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"9e60ad6c-ba80-49a3-9591-59ca99e0b0f7.Record","label":"7 - Look Up Record➛Group Record","reference":"sys_user_group","reference_display":"Group Record","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"5187458a-6238-4cf1-a3b1-4661d8113cf0.record.channel.number_of_posts","label":"2 - Update Record➛Post Record➛Channel➛Number of Posts","reference":"","reference_display":"Number of Posts","type":"integer","base_type":"integer","parent_table_name":"x_1121721_social_0_channel","column_name":"number_of_posts","choices":[{"order":0.0}],"usedInstances":{}},{"name":"5187458a-6238-4cf1-a3b1-4661d8113cf0.record.total_of_clicks","label":"2 - Update Record➛Post Record➛Total of Clicks","reference":"","reference_display":"Total of Clicks","type":"choice","base_type":"choice","parent_table_name":"x_1121721_social_0_post","column_name":"total_of_clicks","choices":[{"label":"-- None --","used":false,"image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"-500","image":"","reference":false,"rawLabel":"-500","selected":false,"missing":false,"value":"500","parameters":{"name":"x_1121721_social_0_post","dependent_values":[""]}},{"used":false,"label":"500 to 1000","image":"","reference":false,"rawLabel":"500 to 1000","selected":false,"missing":false,"value":"to_1000","parameters":{"name":"x_1121721_social_0_post","dependent_values":[""]}},{"used":false,"label":"1000 to 5000","image":"","reference":false,"rawLabel":"1000 to 5000","selected":false,"missing":false,"value":"to_5000","parameters":{"name":"x_1121721_social_0_post","dependent_values":[""]}},{"used":false,"label":"5000","image":"","reference":false,"rawLabel":"5000","selected":false,"missing":false,"value":"5000","parameters":{"name":"x_1121721_social_0_post","dependent_values":[""]}}],"usedInstances":{"9b635341-0a79-4d24-9116-19e8593f791d":["condition"]}},{"name":"5187458a-6238-4cf1-a3b1-4661d8113cf0.record.channel","label":"2 - Update Record➛Post Record➛Channel","reference":"x_1121721_social_0_channel","reference_display":"Channel","type":"reference","base_type":"reference","parent_table_name":"x_1121721_social_0_post","column_name":"channel","usedInstances":{"bd3ed5b9-efcd-45b1-be74-b879a3657675":["record"]}},{"name":"9e60ad6c-ba80-49a3-9591-59ca99e0b0f7.Record.email","label":"7 - Look Up Record➛Group Record➛Group email","reference":"","reference_display":"Group email","type":"email","base_type":"email","parent_table_name":"sys_user_group","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"31863b7a-49bc-40be-9978-418c68e05a1a":["ah_to"]}},{"name":"Created_1.current.channel.number_of_posts","label":"Trigger - Record Created➛Post Record➛Channel➛Number of Posts","reference":"","reference_display":"Number of Posts","type":"integer","base_type":"integer","parent_table_name":"x_1121721_social_0_channel","column_name":"number_of_posts","usedInstances":{"bd3ed5b9-efcd-45b1-be74-b879a3657675":["number_of_posts"]}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Post Manager</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 16:58:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0acab4be83aa36106c97b5dfeeaad343</sys_id>
+        <sys_mod_count>58</sys_mod_count>
+        <sys_name>Post Manager</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_update_name>sys_hub_flow_0acab4be83aa36106c97b5dfeeaad343</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 01:28:12</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>ae1977cb83623a106c97b5dfeeaad35d</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_variable_value action="delete_multiple" query="document_key=0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=0acab4be83aa36106c97b5dfeeaad343^sys_idNOT IN42cab4be83aa36106c97b5dfeeaad348"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>0acab4be83aa36106c97b5dfeeaad343</id>
+        <name>Post Manager</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 16:58:14</sys_created_on>
+        <sys_id>42cab4be83aa36106c97b5dfeeaad348</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 16:58:14</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=42cab4be83aa36106c97b5dfeeaad348"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=0acab4be83aa36106c97b5dfeeaad343^sys_idNOT IN161bb0fe83aa36106c97b5dfeeaad394,1e1bb0fe83aa36106c97b5dfeeaad374"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</model>
+        <model_id>0acab4be83aa36106c97b5dfeeaad343</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_0acab4be83aa36106c97b5dfeeaad343</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 16:59:37</sys_created_on>
+        <sys_id>161bb0fe83aa36106c97b5dfeeaad394</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 17:47:12</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=161bb0fe83aa36106c97b5dfeeaad394"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</model>
+        <model_id>0acab4be83aa36106c97b5dfeeaad343</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_0acab4be83aa36106c97b5dfeeaad343</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 16:59:37</sys_created_on>
+        <sys_id>1e1bb0fe83aa36106c97b5dfeeaad374</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 17:47:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1e1bb0fe83aa36106c97b5dfeeaad374"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=0acab4be83aa36106c97b5dfeeaad343^sys_idNOT INd61b38be83aa36106c97b5dfeeaad3c0"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 16:59:36</sys_created_on>
+        <sys_id>d61b38be83aa36106c97b5dfeeaad3c0</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 18:11:00</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY2W7jNhT9FUFPHcAFtNhxnLcZJ4MGmE5ax9M+BKlAiaRNlCZdiVLiDvLvvdRiy1q8xMrUeQpE0veee3juwjx8NznyCTevzCnyOTF7JhOKhALx6WpJYFnpZU+ghd5bIIGRkuHKvFJhTHomDeViShZLjhQcpohHsChDTELzyu6ZCeIxuV9Ftxgswe9TM7lNM9+G72fPth176NheJAOGuGd5SxkpOIFZBLZXf+QHf8tWgznjOCTCvHp47JlLFIJZpV1+r2wx7TegARo5xApc23Ucy3Iu+7Z/4fq2g11ELAsMVjmo4FQNVGyCJM+KCEzwOv4aSyFB+E7w1frEHEjOGFmg54j9C9YvLX2OEsAekGxv/enlNGTLwVyygNwtFZMiW8lwZpuSxwvxNcOvCSQUxVwVBMJKHIE9stSQNYgcEb2fy6dJ4fAzE2l0+SaXAeLrL6RUyPxYkUgTThkH6r2Mm0jGYYp+cjO+m1x7f36cjn+5mXiTm/vp5HY8vbk2X9K4vH9ibTFDmGPxsnBe1rf+mRGuL1DECx/Q9MwoCNlSfQwUSwq1vfQ2Ch5LgVnKSk3FQbEVbau4iH6XjC2rVchByWMh5r9ufq8LN1s8TrcXFwhhglp069OSbsuRN0BTDSSUo9ul4HzlEAn3Let/EnFejF6r4SckVOQp6SGMvRJLkPJgWIcoMeHXG3+wzmYzkD0Ty1hFe0WdxVZX9n5Nh7EAE976hurKTolcM/qFQYW8eoC8LNjKQ6BfcouTWBhSGEEcAk3KgJs2CutGilOrg94u0Cznmt4TTgJVkgf9FpW/fmVRxMSshH7tPF2pe+erMoSizJ7i9LHLtK6TnlTiqaT30blt25T6hDrWUGe2bbk+ta2hNUAUu5YVOKXcroNpRakqkniTHD8uw6NUjPyA269SnIO3ytlwkHaTbeEXJGiJ5IVk3A00uyNojoZWKYjuURVxLcts+XpbnbtC63gaQDhB8AtcxHhItz+gAlIun6DWvqL6URmSWShjgatVSNs0GPzdOtFR3fNR8Pdut5sTxk/5tX04txq4ob0QLhKrDqqfS21/RPrEgqLnQr3zB6ORHyCH0uHFkDh2pfptYDRiexdVb8+1J026aauAjcpNmgR/RO07AWCtDh4N8PQKmAuzsf5le++j0j3NifAAauhxlr51KwVvxhkmxV632V5znWzy+9SMp5ejYGAPh8EQ3jGQ8bRPfGT3nQEaDS/cy0El42tQdsFUDcz8kNdNtIpSIC3V4Fu2dV7P9beUbUSU0u3o+C6dnkeZg1K/1FdipAVFhoam07jdHDTuCXS/9H3bWdeWal7r1+D6E6xvudbT3Vcpfm6A0+XrScB4fwg1LVDObZyoiCTZZv3kJxXpXw5G1G0uMXTUVGI2YNphnv14caAUklZRNc0Zh6Ze0pjBrYPBK5KpIpPyxLBjpOmKFLtzUpy3I8U9eYwqcrH1HfkasO+ohaVzxev7mBTEk7SxTjNq5P80JNjwV4aaEyCTw6QMrgztt8vOkY28tUYGy0Y+sXTXozTN1bCvpQEbRvhDAn+bRlWRQrcvYIKHaDBwW+bhUfUF3ARoD96zb1tHSyRpUtzO3nWc3arNxu5VyqBtRRzYlzqNurk5nRZ1Y3vaF/XpjWfX+70BxZm2lMf/AIfPq9dQHwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=0acab4be83aa36106c97b5dfeeaad343^sys_idNOT IN1c6d703683ea36106c97b5dfeeaad342,39b281fe83ea36106c97b5dfeeaad3ea,9cb50d76832e36106c97b5dfeeaad322,a84bf03e83aa36106c97b5dfeeaad367,adcdfc3683ea36106c97b5dfeeaad329,bacb783283ea36106c97b5dfeeaad32d,c17249be83ea36106c97b5dfeeaad3fb,c99b343283ea36106c97b5dfeeaad32e,e3d489f2832e36106c97b5dfeeaad35d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Verifies Total of Clicks</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:09:34</sys_created_on>
+        <sys_id>1c6d703683ea36106c97b5dfeeaad342</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 17:47:12</sys_updated_on>
+        <ui_id>183cdc22-da9e-430f-88da-cb6835678486</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YXW/bNhSG/0qh69ATJUqmclfEDhZgTQrH6zAUhUBRhzExWlL1kSYN8t9HSnQs2Y5nJG62AruzjnjI93w8IunPD45MnVPHTTlQRjAdY891sRuGPmc4SfyQJ24iiHPiZGwJemQtl5A3dSwUu9HWW6YaY3b171RWhWL3n6xJMFWBNvOFVGkJmXP6+cuJU7BST1RD6Zw+bLyq7wuIFUtAae952cAv53aKQzWunKcZSxS8s1qfFW8W1NYkzxWwTBvyMjXCyIkDdzVkKeh12zBOnCXLUlbn5f2TpQSWXmVqbVjIrNbTOWbwXSW/67mJa8YJ0DFy6N49PcY2X52ZL3LJ4aqoZZ51ltrEYF/mqllml10QJtMgWKPqVaa1pan0fFAYzUaEVSSuF/m32WrBc5m14dmXKudMPT2xui5l0tRQmcI0cr6Zm870267ygIKlXjZesqKQ2U1clPmtbJfSypejG6UfRkLl37TESt5kI8ZNmCOdUDY61/ZJa/7ESmli/qCn0c5myd8z+bWBC1N+zhl1ecBQ5HNAJEw4ooIL5EMSCD9IaDJ2ncc2v/HXxkTWZcrmJO7SqgdUvJRF/V5LuAUb/uOJ5YDivT0mtlup4gtIGwU9FrZReDEFT7VbQXCAwJXv9VrZ85otAmVvHQtBeDQIqOtuYMCXWV/ELiR66v+jaPRzNoSjX7W3YcPzsJ8CRzh1KSJe6CHqkzEaRzRxie6LxIdXs8H3f3+j7T5Lm5K1RfshbEzWsx+qb4fr85ItGm2F+nbLR/D/JrEiYStFQxx62f5RNCy034TdV6aSemfa3jsAs3GQoIgC03xEGLGIeCgKYQxE0NBn0av5ING+/oPeGaoErpuoR8XDQ6DdSEAZCj1fE8yFVugnWO9zIU4pxj4X7qjze3w8JkQ5b0xF3l1MVhwdEMd6e7KBbAZm2Unt7LFM1+Dg/eCY+h3Gje/9O9x0Cl+PzTA7G8wM6iKk0qWMW9FxlTdlG+9senY1m8R/vJ+f/TqdxbPp9Xx2cTafTt5q2yFCYB+HIcLY9RHBSWgAC5ALASOBR8Ig9P4Rqy6otoFeB1jvcMbzLJUmnqoHWZ3XTMW5iLmS/K/q4vryaj798HH+5zZO+4a+jLOzvqJDo9npvCtEi9vAZmnzj0Ub2TrF/Wy8DdIzxG2Q4TdhB1IaJoE+rYGg+oPvjymKsOehMGQpxoSnwj0qO8HebmO9k9B6zjU7dzHGHh57WH99uNRsuHGRV/U2OR876wvv/O2t/bJb+lDZA+dnwrB8DGyWD++I15yf/Bg3SM/GdX9QmSruWs2KFm/5N4CHaURJ4iM/IQEikRCIupQgAszlgZeOCeYvPsp9+Rst2zcsEBMAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1c6d703683ea36106c97b5dfeeaad342"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Notifies Managers about Total Clicks</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>9b635341-0a79-4d24-9116-19e8593f791d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:32:54</sys_created_on>
+        <sys_id>39b281fe83ea36106c97b5dfeeaad3ea</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-24 17:22:51</sys_updated_on>
+        <ui_id>31863b7a-49bc-40be-9978-418c68e05a1a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Z3W7bNhR+FU5XGxC5jP+VXnUJugXo2qI1OgxNIVAUZXOlRY2kmniGgd3vEQbs4fYkO5QoW45/ojpZ2gG+snXIc853fkUevZ97PPbOvF4wxP0o6ZIB7rQ7GA/bQRB1ggQPBwE+jYl34qVkymAnmYRGwuMnInL7PJ8HrI9J3Kd+RIbY7wak4we94NTvBZQEAcMRTgatN4xKFbfYlHCxWCAQEHOdCTJ7d185dMJFrFjqnb3/cOJlRAFOw5R3Nr+1ZGYZCwWJmAB1b43i6RjYm5pfMY7kpi+sZHjUlUxAaAF0Tjx2Y1gaM9CREKHZiTclaUyMVDPvzKgcCIqR+FUqZrUdN5r/DvKGGGO7njAwgVoFXu0xdP4ryXQiOWWvMsNlWlIMiYTjoVLk0/Rlidl6niUkF6byPFByDfJYZqGmZokkeTuR128qhc95WljlFoWkRCyfiAHbo9wwbf3OBJuCoHBKsgw8EmZKfuIFM2CZtsYCHlqJkNegVPNx2iLUAm+BZ0jrOdAvCvI7ori14icQA8wWuOBTXgTXs97zFoVDwt9yC6U0zRkRln6ADZoqnplnoOETc3gXJy7tcb8fRf2oN+is4h7QJB5ESZ8MaGcV6msCaqdEfQyL1KsVwOlmLhfYDs3META/eW5hVtnZAGXFfJlSkccM/VzB3WeBS9tISsFIusrb9v68dZSNxJ1wmztemYTISARhEzNE0FKzJZoJQwUA+EcM4hppCFcLjSTiDnyN4wTNZI6muTawzcCKIWoMf1TZBrxauXQfpVhcaB31Ymvc/xfVdN/SOY33tUzWX+uSEaW1itksmAdq4w0wVYzfn59vQbijkfcOK4hjJ3+8Tk72hj5prwdbxrNaPl7lGHdohixo3/B0NqVMSWki8MzHYjG+8q7KbewXmSv0WkJDKtl0RlJEBdG62mnFhJDAFnvGhbjykDYzwZbrZbjPoN8JnrKnsE5lCullWMyLYFc7CxNhuQBmRRWIq9X5PIlDo0iqE6mmZzjqDZN+EPk9DIembg8P/ajbxn4n6kVtgtunAxwtFpUZ+8GDKoQIpSwzeqUiTPK0CK8GTADUptFNxYgf2QwXLaYNjytRF0B6DfIv4yZmFlB8h7n4JRAOdRer5dJNNgG4G7MECi9ZwzN/BbY4PBbEkcxub3Ooqr0jxcdjppCPyvMvOodmA34ucrDdH5unZUqWq43AaXiTmmrnLvmlhCdWRAORRCl53dzzRSv2KRSK+VymNU3//P3XDpx3E3ZYAp2nkl7366FaoJ0aOBKtYr9ZUmFCKIlZ2CT9baXVIe+UhlJZq157HOMQUw/Zblx6shLxCpotWm5FlRyUcfoR8gKIaFeOgPs/I/fKnueXrdznkOdbOLa3y1QWzdIF/Y8/G4ejdP/nhaxGgKOpIQKdC/CFPa9CjSJ4s6FvXzCt7Sk2RT2Mv2s5xqzk2jzkuNfMf/caeZjO/tU0zmMTOzaxYxP70k3ssHvZj6OfXlS3sgZH8+WtrDyYb5zU3b1sYqZidSsb3PNW1u/1Ov3jtax+Lcuu43asZJY52x7katbdG38arwJeTnUOHS4vFg84WLiQNLcuRpcXVR43sGM5wyunVG8qe27b5/I5dkpCHq/SGt9r+vZMa0k5tDRdm7RdczNBZNvQrNNeLwCeUl6k6PZCuFwtP2xBlLPwg+uBCkZUeCsv3TTuy4zPCmeERdzvGqTt//bQXaVPTeaqRPRMh+BMFY6VzLPNCvjBkQ8cRluV6GWpsincNeYd8F0FrNFcAZzeqwBGkPVrQ2JkHIzaOO7Y9etdn+uwTFBnW6H83m2/t38YS9fe8zqPfmXU1PK6OI7N5+58Fp62aK7sXWix2HGU+WYz9w+S8SDfE++2fcm4tHybN3YMpPvHL4tf07eQeG9PZHgtuI/zKaQBpIrx1peQfR9CuscPIV/rh5AP/wK6TQRWyyEAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=39b281fe83ea36106c97b5dfeeaad3ea"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Finish Analysis</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:45:54</sys_created_on>
+        <sys_id>9cb50d76832e36106c97b5dfeeaad322</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 18:11:34</sys_updated_on>
+        <ui_id>6394a16d-0f03-49ea-abe3-5295f5490611</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8HPxlh2mrV5GwuBPawd3ehLV4QsXScC2fIkOU0W8t93Zctpmm5dKIExmN7uh8495+qg+20kRTSNxiBSckUmPCd5nqVpdjkmxSQvSCZyBkCiOKpZBdhpgGsjMF4x1frEdvvBAHMgKEl4awzUbrfDupC2UWxzF9oww5dSCaxH0/uHOGqYQUQHJppuj0pu0wBVrACFF2eatxWCjj7OEONUtsPt24HuMX0/A2MR0Kn0SSx5PiSNI1g7qAXguJIpC3FUsVowp80mmjrTYgJVi5tabfYdS1m7XmnF1lb+QPxx6vtKQGk8bGEf0rChYTlacrhpnNR1n3GsUMPmtGqr+rqX4HcLJWuVO9htaxEPGk/Zk+gZll+W+vF2mDeXdacusFWaM7WPmHNGFq0D658DFHRLqVjTyHpBG6NXsruMVKpkoTBISqUfcaaVizph3PNOcEEsmWN+1qXvmJFexCeEwcu7Tjz93vq5vYxAmHaaO8G0eyhstdzIxr1H4BUEmrs42LW4eM0A/OrpvQ8wnyy7poRk5F1GqNVcMkVT2mjrXpr2c599m3G/+tGj6370qbSfXf6NjGDdZ7ng3IuzOffyLzk3MPrHrPsnw6bZqz/WwUt3HrUHZrUOP9dvbZrmIn/p0KPqG50KFWI6GPWo8cmcB4C5BCXsL0QMVg0D6CoM2H+0Z/MrmaTd+f/fnvG/ffgJhWn9iCAIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9cb50d76832e36106c97b5dfeeaad322"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Verifies Publication Date.</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:00:18</sys_created_on>
+        <sys_id>a84bf03e83aa36106c97b5dfeeaad367</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 17:47:12</sys_updated_on>
+        <ui_id>4deae60d-c475-47bf-8aec-204000b6cbf3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XW2/bNhTHv0qhZ8sTJUqW8lbEDhZgTQrH6zAUhcDLYUyAllRd0mRBvvtIiY4lO3GNxE1XYG/SEXn4P5efSH6+dyR3ThyPM4gJRvEE+Z6HvCgKGEGUBhGjHhXYGTkZWYEeWcsV5E2dCkWutfWGqMaYPf3MZVUocvfJmgRRFWgzW0rFS8ick89fRk5BSu2ohtI5ud/6VN8VkCpCQenZi7KB386si0M1rifPMkIVvLNanxVvFtRWmucKSKYNecmNMDxy4LaGjINetw1j5KxIxkmdl3ePlhIIv8zUxrCUWa3dOWbwbSX/0b6xZ8YJ0DEy6L49vqY2X52ZLXPJ4LKoZZ51ltrEYD/mqlllF10QJtMgSKPqdaa1pam0PyiMZiPCKhJXy/zbfL3gmcza8OxHlTOiHt9IXZeSNjVUpjCNXGznpjP98VR5QMFKL5uuSFHI7DotyvxGtktp5avxtdIvY6Hyb1piJa+zMWEmzLFOKBmfafu0NX8ipTQxf9Bu9GSz5J+Z/NrAuSk/YyT2WEjcJGDg4ogyNxZMuAHQUAQhjenEcx7a/KZfGxNZlymbk7RLqx5QsVIW9Xst4QZs+A8jy0GM9vaY2G2lii2BNwp6LOyi8GIKHmu3huAAgeu5Vxtlz2u2CJS9dSwE0dEgiD1vCwO2yvoinkKip/4/ikY/Z0M4+lV7GzZ8HwUcmIu4F7vYj3w3DvDEnSQx9bDuCxrAq9lg+/+/yW6f8aYkbdF+CBvTjfdD9T0x9XnJFo22Qn275SP8f5NYk7CToiEOvWz/KBqWet6U3FWmknpn2t07AJFJSN0kBqL5SJBLEuy7SQQTwCKOApK8mg+c7Os/6J2hSmC6iXpU3N+f6kapgadozJpSF6J+eDgmKjlrTN7fnU/XtBygdrMJWbnb8i0h3HpPJd/ggfbjYap0GB2B/3Po6BS+Ho5hdrbIGNRFSKVLmbai0ypvyjbe+ez0cj5N/3q/OP19Nk/ns6vF/Px0MZu+1eaChUABiiIXIS9wMaKRwSh0PQgJDn0chZH/XXi6oNoGeh1GvSMYyzMuTTxVD6WioUqy9n+T6jDh/OricjH78HHx9y5Pe8e+jLTTvqZD43ly8lNBWuAGNstbcCze8M5p7VcjbpCeIXCDDL8JPcDjiIb6VAYi1kezYBK7CfJ9N4oIRwgzLryj0hPu7TbSO/FsfG7ouU0R8tHER/r/wyRRqZcWeVXvovOxs77wbt/ezi+6pQ+VPZj8TBiWj4HN8uEf8Trzix/XBunZutYPKlOlXatZ0eItr/s+ipMY08ANKA5dnAjhxl6MXQzEY6HPJxixFx/ZvvwLErgG6vgSAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a84bf03e83aa36106c97b5dfeeaad367"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Set State to "Follow-up"</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:11:18</sys_created_on>
+        <sys_id>adcdfc3683ea36106c97b5dfeeaad329</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 17:47:12</sys_updated_on>
+        <ui_id>8139760a-666e-4b54-b481-a75271099da3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2SUW+bMBSF/0rEc4IwEErzNimKtIe1Uzf1passY18SSwYzMGmyKP9912CSLF2rqOo0TRpvvviee87197DzpPBmXgwiINck4RGJojAIwjQmWRJlJBQRAyDe2CtZAXizBq5rgec1U60t7HZTkl7F05RNkjBKJzHPyYRh6yROEiJSQiKeB37ft99jp5BNpdj23glgha+kEjWU3uzhcexVrMZZBmpvtjv7ZbYVUMUyUNg417wtoDSjj3PUuDTH0H03BDkPZmfgWTh1Km0Rf1k/JBh7sDFQCsBxOVMNjL2ClYIZXW+9malbLNTAxG2ptocbK1maPmnBNo38gfpxYO/lgNG428LhSN2GhuVoyeG2MlKXfcWwTA2b06otyps+gt0t5KxV5mS3bYN6UFnL1kTvMP+y0k93w7yFLLt0zq3SnKnDiRlTy6w10NjnAAXdUgpWVbJc0qrWa9k1o5XCXyo8+LnSTzizkcvSZ9z69nFBzF9gfd6V71ktbYhPKIPN+y48/d7auX0MZ5h2mbvAtHsovNrwWlbmAwqvwdncjx3IQfgqAHB8747f5gTkxjAD39ogiET4nNKzv28j9isUqGlg1KuOL/Y8CCwkKNH8JoSD1rgBdO0GHLh9N3BJEnTff3z/AL7Z9DUU+PXx5U80jwhvKCEhuQoJbTSXTNGAVroxz2n+3FffSLEdPbrpR19q+5fmF2IMEJ/WHMDTd+M3/UvkOkf/GLovAfv4E9n533c6CAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=adcdfc3683ea36106c97b5dfeeaad329"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Increase Number of Posts in Channel Reference.</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:02:39</sys_created_on>
+        <sys_id>bacb783283ea36106c97b5dfeeaad32d</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 01:28:12</sys_updated_on>
+        <ui_id>bd3ed5b9-efcd-45b1-be74-b879a3657675</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VUWvbMBD+K8XPsZFsJ3bzNlYKe1gL3ehLV4QsnRqBLHmynDYL+e+TbTlNu7aUEhiD5e1Ouu++7/RdfLONJI+WUQ4c4VO8YBnOshShtMxxtcgqnPKMAuBoFmlag79pgRnLfbymqusT2+0cl0U+L2m8SLMyzpnAMfWlcb5YYF5inDGBkrEuYSuqNajdziNw2TaKbq4DkM+wlVTcgo6WN7ezqKHW93Rgo+X22ZHbNEAUrUD5wjPDuhq0O/ly5jHeq2eqvpoEPRfY9/AxD+hE9kl/1PPBaBbBgwPNwbcTVLUwi2qqOXXGbqKls51PWKD8UqvN/sZKajcqrelDK395/Bz19wR4aSxMYR+SMKFpOEYyuGycNHrMOFqpaXJGdbW+GCX0swVBO+UOZtu1Hg+annJPYmQovq3M/dXU71zqQV1gqwyjah9R56ysOgdt/xygYBhKTZtG6jvSWLOWQ7GnUid3ygeJUObe92zlnU4o63knfkA0Off5syF9Ta3sRXz1ML54N4gnP7u+7ygjECaD5kEwGR7KX22ZlY375IHXEGjuZsHQKH3TAPD43oOP2wND666uwBIjSGNa1/7oEMr4dis4cZbqVhhbL0uB5kUlUCxwKrzRYR5TzosYVygrirzkaYFf8vhRsT+2Ld+h9owcnIycZu+e1wRwLkHx9oUBhoVxoQFZhwb7nTna0uAFGn7/V+d4qzMlPcXdfo2q+Vu2YKePLjjAf1ylB4JxiosUk9YwSRVBJHwA/lyNz/uDD/q6J3ByMRJ4L/knxa+ImWx9mAuWnh/N0eVf8nJg9I+Z+bV//9vfLHp4LtAIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bacb783283ea36106c97b5dfeeaad32d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Search For Social Media - Gestores Group</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>9b635341-0a79-4d24-9116-19e8593f791d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:31:45</sys_created_on>
+        <sys_id>c17249be83ea36106c97b5dfeeaad3fb</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 17:47:12</sys_updated_on>
+        <ui_id>9e60ad6c-ba80-49a3-9591-59ca99e0b0f7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1X227bOBD9FUHPtleybMvO26KBiwLbDdBk89ItCEqkbGJpUiWppE6Qf9+hblZsxZYvwbbAPhkeXubMmTMz1NdnlxH3yh0Tb5bMZuNp6HlB4HmTSRBjP4qCSRx5UeS7PVfgFYWdWiqDzDqlYHrAPKttWMdgIkynHK/vyxXsGOk8gT1eMk4UFe7V1289N8UKbjNUuVfPW0v2asRxRDkc/7CULLaeuoKsDt4CIueuQNkCPP+5As/l9VIRiyXoufSHoYJQcJdgrmnPXWFBsJFqXVsUxeRG8I1hyYSB21y7+YdmT3B1MLT7EgphxbRYq/+ikqPCXGDQEPxzjb5mrYXgEqr30tvsf7L78fZ+QpsH/Bcgl9AEZ9x8OM2nf6zPofVZBHiTGiYhxW5g6ccRL1mJJc9W4s8iRW6N8L5FWcXK9RsCyzQQS1ObPJuNMjXJ7VI+fqmYnzOR4yoXuYwxr/9hYxSLMmN5eXYTghJGOUFMcCasJ6MyKxXK6Qo8oBVOUyYWKFXygeW3QiyrwYLDn0HC5aPlgi3EAMc28gGICA/mYL/OzfdYMcvCZ7gGDveswyUcLf0hHSuWGvTIyIKajfdqF5HmEfN/2tZLddU1lIfnvuQCRN8zG3FBdMkVytNiNxQ+fwe8D7SkxWY8rz1/b+1hslVnRVob6thtDSc3hbnNi5NLptcZXHX4xirTidZv4S07Q5F7Ufio1Hyx7jD1jusOdfEcVTu7RWFFckZNvKP022rtkGQLJg7pdrZ3Zsw2OmAJWgF7LOUUKRpD0jXCiqJEZoKgIpSGoC21CVPalJt3Bf6FmkwJR4IYHLOkTr7bqXdfYiJ2iK46+ClxqvBKDNqB8Jw8PKcO7zgy3pijo4tVyujISnk90+aY8Zx6bWjayB1VSqo3ZumBrO1Jf8dB2xGUf1FQ50/iNr23TuQDWC88p9+nJ507LWOKo9EQT8LA9z3P90joTcPQn06iZILDUbIpNIS0iGGcw80JCAOuR5UQqqx6u62lmOmn9pA76K6/zcsruuKtDl9L8XfmecPQOBYw5NmpAB8OqewXkZScYrGR5/g/axiXGq3n6jhjd9vcFKY/2pL2XpM4Y38J9j2jn6woptQbTn0S96ehH/ZHCZn0ZwSP+3gWjcOA0HiUnP+uJOO9T7fGfI6lIMxGoRu1YdesHANyK2OGufOZEoadvvORatAO1bu10+XIibO5ibBrdK2H20KuZm3TVs2KC5aP9//btPsc6PQEJXsfaXi0yXdxXeOTeq0R0KTQQsks3ZXyx9J84hiw3l59R3VA+urwLvJSpPnfrc8n75f/fPo53yoAiHHINipI1zJTOSsPKOaZzhcUFrp8s5/ar7/9Cygjb4wqFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c17249be83ea36106c97b5dfeeaad3fb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Sets Post State as Published.</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:01:43</sys_created_on>
+        <sys_id>c99b343283ea36106c97b5dfeeaad32e</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 17:47:12</sys_updated_on>
+        <ui_id>5187458a-6238-4cf1-a3b1-4661d8113cf0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2SUWvbMBSF/0rwszGWnWZt3sZCYA9rRzf60hUhS9eJQLY8SU6Thfz3XdlykqVrCaVjDKY3XUnnnnP13W8jKaJpNAaRkisy4TnJ8yxNs8sxKSZ5QTKRMwASxVHNKsCbBrg2Avcrplpf2G4/GGAOBCUJb42B2u12eC6kbRTb3IVrWOFLqQSeR9P7hzhqmEFFByaabk+O3KYBqlgBCh/ONG8rFB19nKHGuW6H17eD3VP7vgfuRVCn0hfxyPshaRzB2kEtANuVTFmIo4rVgjltNtHUmRYLmFrc1Gqzv7GUteuTVmxt5Q/UH6f+XgkYjYcp7Lc0TGgYjpYcbhondd1XHCvUMDmt2qq+7iP42ULJWuWOZtta1IPGW/Ymeofll6V+vB36zWXdpQtuleZM7XfMOSOL1oH13wEKuqFUrGlkvaCN0SvZPUYrVbJQuElKpR+xp5WLOmHc+05wQCyZY33Wle+YkT7EJ5TBx7suPP3e+r59jGCYdpm7wLT7KLxquZGNe4/CKwg2d3HANc1eBAAO/91Rao9wtQ5Z/damaS7IU0pPTl9H7FeoUNPBqFeNz/Y8CMwlKGF/EyJA60IDugoN9ty+GbhkknbrP75/AN/i4iUU+NXh5480DwivKSEZeZcRajWXTNGUNtq6pzR/7quvpNi3Hl33rc+1/cvjZ2IMEB/XAsAXb8bv5V8iNzj6x9B9DtiHn6xunicgCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c99b343283ea36106c97b5dfeeaad32e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Verifies follow-up</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:42:18</sys_created_on>
+        <sys_id>e3d489f2832e36106c97b5dfeeaad35d</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 18:11:34</sys_updated_on>
+        <ui_id>7a39e27a-0780-40b5-9d8c-ae4fececb20c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YXW/bNhSG/0qh69AjJUqmclfEDhZgawbH6y66QqD4EROgJVUfabIg/32kRMeSv2okbroCu7OOdMj3PYePSPnTo6e4d+5BzgShGJEx8iFEMIoCRlGaBhFLYSqxd+ZldCnMk7VairypE6nprYneUd3YMDS/uaoKTR8+upCkuhImzBZK81Jk3vmnz2deQUszUC1K7/xx41b9UIhE01Rokz0vG/HLpRviWI2r5GlGUy3eOa17xdsJTTTNcy1oZgJ5ya0wfOaJ+1pkXJh5Wxtn3pJmnNZ5+fAcKQXl15leBxYqq81wnn34vlL/mLExtM9JYTwy0d17vkxcvbowW+SKieuiVnnWRWrrwd3MdbPMPnQmbKWFpI2uV5U2kaYy44nCarYinCJ5s8i/zlYTXqqstedu6pxR/XxF67pUaVOLyjamUfPN2nSh33a1R2ixNNMmS1oUKrtNijK/U+1URvlydKvNxUjq/KuRWKnbbESZtTkyBaWjSxOftOGPtFTW8+9mGJNsp/wzU18acWXbzxglkIUUxAETAEcpA0QyCQKRhjIIU5KOoffU1jf50lhnXaVcTZKurOaBipWqqN8bCXfC2X86cxwQdHCNye2lVLGF4I0WPRa2UXgxBc+9W0FwhMBV7s1a2X7NDoGyN4+DIDoZBATCDQzYMuuL2IVET/1/FI1+zYZw9Lv2Nmz4Pgq4YABxSAD2Ix+QAI/BOCYpxGZdpIF4NRvs8Ps33l5nvClp27TvwsZkPfqx+nak7pfs0Gg71I87PsL/N4kVCVslGuLQq/b3omFh8ib0obKdNDvT9t4hEB2HKYiJoIaPGAEaYx/EkRgLLEkU0PjVfOD40PoTvTNUKZhZRD0qHh9Dk4ZDQkHkB4ZgJo3CIEVmn4sQJwgFTMJRl/f0dEqIctbYjry7mqw4OsLHentyRjaNOXa4Gz1RfA0OOgyO7d9x3AT+j+GmU/h6bIbV2WBm0BeptGll0opOqrwpW7+z6cX1bJL89X5+8et0lsymN/PZ1cV8OnmrbQdLiQIURQAhGACM0sgCFgIoQopDH0dh5H8Tq85Uu4BeB1jvcMbyjCvrp+pBZiZNZK6t56b4u4Ew4O5dsQHT/gdfxthFX82xTnYm77LnUBvEHGnBqUjDWye4n421QXmGqA0q/CbcCE6iNDQnNSGJedkHYwJi5PsgiihHCDMu4Um5CQ+uNto7Ba3HXHNznyDko7GPzJuHKaoTmBR5VW9z80cXfeH3fvvF/qGb+ljZg+Q9Nhwfg5jjwz/hJ85PfoQblGfjU3/QmSrplpoTLd/yLwAfkZjgNABBikOAYykBgQQDLChkoc/HGLEXH+M+/wtQj6eCDBMAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e3d489f2832e36106c97b5dfeeaad35d"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=0acab4be83aa36106c97b5dfeeaad343^sys_idNOT IN74fdb47683ea36106c97b5dfeeaad33f"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fcfdb47683ea36106c97b5dfeeaad33d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Post Manager">0acab4be83aa36106c97b5dfeeaad343</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:12:04</sys_created_on>
+        <sys_id>74fdb47683ea36106c97b5dfeeaad33f</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 01:28:12</sys_updated_on>
+        <ui_id>9b635341-0a79-4d24-9116-19e8593f791d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0XPiZHt2EvzVjoKg26FtvRlK+ZakhNRWfIkOWkW8t935Y80LBkbo497s879OufqyDtiWt+03j2aK+fkUpPF1+cJkTpg+L0jGmpBFoQZzaWXRpMJWYNqA7bbZfH8wyybwzRP0vl0xqp4CmkZT2d5HvN5HKesopEVzFgeeeNBFaYqmJLsxe3331pKU55Rii25dI2C7dP7d2YrqbgVg7AGLOrxwpLF7peQ3zaiUFAKhQQevJV6ieWS4+kSsiqLacbSJE8TSpP5LC5zpJPwFMQsx7yx8PpoT2dWF4Yg5Mb2SD9wSeiEiFcvNBc4rwLlxITUoDl4Y7dk4W2LgBXA77TaHjJWUnvsRkLuq5M/ROhEacisBApjoo8ejsWw5x5mKyOZuGs6bh3ioVRDDTOqrfWXXkK4IVFBq/x4Q4i0DvuJJpAONAZO1cPKbO7HgTdSdwKHoDIM1OEEHtdQtl64cBtCiRobFTU0DS6naKxZy64YudTRUuEhqpTZ4NDg1AhYIB7hjiC6QfxjBz+BlUHFZ2yDxXiDrnDMymbU1g0n+24rxfc28On1DUqKfhmY0Jdd4Zi1GEjvJ6cvouiAt2dxazYX18GJF/fgxam5T+LvYdGKQhVfsvi8RSE9Z9GL2w45Neqo6Ddujf/g1gH5K7tm2X+3Hrs10CzBSVZ0/2BsF97+P9v1OdiyH+F6D3HBpEMmjwH7NP7nQ2CLty7ZMbQx9iVoeMP2PwFvz7hEMQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=0acab4be83aa36106c97b5dfeeaad343^sys_idNOT IN2381493e83ea36106c97b5dfeeaad379,66b9020f83e2f6106c97b5dfeeaad39c,93f77b0b83623a106c97b5dfeeaad3c2,d7f77b0b83623a106c97b5dfeeaad3c2,ef81493e83ea36106c97b5dfeeaad379"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0acab4be83aa36106c97b5dfeeaad343</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>aa368226-97d2-45cc-b322-db07cd0fa9c5</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:27:50</sys_created_on>
+        <sys_id>2381493e83ea36106c97b5dfeeaad379</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 17:27:50</sys_updated_on>
+        <transform_compositions>[{"id":"06190ffa23a220103a3339e1d7bf65f9","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{"":""},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="add">50980bfa23a220103a3339e1d7bf6510</transform_definition_id>
+        <ui_id>8c2e51e9-eda2-46d8-a43e-2990df87b8fa</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0acab4be83aa36106c97b5dfeeaad343</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-24 17:21:37</sys_created_on>
+        <sys_id>66b9020f83e2f6106c97b5dfeeaad39c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-24 17:21:37</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>0b58f69b-5091-4508-b420-3b5b2a02170b</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0acab4be83aa36106c97b5dfeeaad343</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.channel.number_of_posts}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 01:23:22</sys_created_on>
+        <sys_id>93f77b0b83623a106c97b5dfeeaad3c2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 01:23:22</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>8f057bf0-f12f-46e5-add7-1b037748d271</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0acab4be83aa36106c97b5dfeeaad343</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>8f057bf0-f12f-46e5-add7-1b037748d271</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 01:23:22</sys_created_on>
+        <sys_id>d7f77b0b83623a106c97b5dfeeaad3c2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 01:28:12</sys_updated_on>
+        <transform_compositions>[{"id":"06190ffa23a220103a3339e1d7bf65f9","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="add">50980bfa23a220103a3339e1d7bf6510</transform_definition_id>
+        <ui_id>d8309be3-f2d8-4d1b-9ad2-c90735697f66</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0acab4be83aa36106c97b5dfeeaad343</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{5187458a-6238-4cf1-a3b1-4661d8113cf0.record.channel}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 17:27:50</sys_created_on>
+        <sys_id>ef81493e83ea36106c97b5dfeeaad379</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 17:27:50</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>aa368226-97d2-45cc-b322-db07cd0fa9c5</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_0acab4be83aa36106c97b5dfeeaad343</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 16:59:37</sys_created_on>
+        <sys_id>561bb0fe83aa36106c97b5dfeeaad390</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 16:59:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_0acab4be83aa36106c97b5dfeeaad343</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 16:59:37</sys_created_on>
+        <sys_id>a21bb0fe83aa36106c97b5dfeeaad39b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 16:59:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=0acab4be83aa36106c97b5dfeeaad343"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=0acab4be83aa36106c97b5dfeeaad343"/>
+</record_update>

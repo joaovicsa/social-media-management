@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Social Media Management">06690fc6836e32106c97b5dfeeaad328</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>NEW</link_type>
+        <map_page/>
+        <mobile_title>Create New</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1121721_social_0_post</name>
+        <order>5</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1121721_social_0.social_analyst,x_1121721_social_0.social_manager</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-21 20:34:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>eff897ca832272106c97b5dfeeaad38c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Create New</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_update_name>sys_app_module_eff897ca832272106c97b5dfeeaad38c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-22 14:44:23</sys_updated_on>
+        <timeline_page/>
+        <title>Create New</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</application>
+        <file_path/>
+        <instance_id>039fe7fbffb46a14c80bf8e4fc4fd955</instance_id>
+        <instance_name>dev329571</instance_name>
+        <name>sys_app_module_eff897ca832272106c97b5dfeeaad38c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Social Media Management">06690fc6836e32106c97b5dfeeaad328</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>NEW</link_type><map_page/><mobile_title>Create New</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_1121721_social_0_post</name><order>5</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_1121721_social_0.social_analyst,x_1121721_social_0.social_manager</roles><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-21 20:34:27</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>eff897ca832272106c97b5dfeeaad38c</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Create New</sys_name><sys_overrides/><sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package><sys_policy/><sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope><sys_update_name>sys_app_module_eff897ca832272106c97b5dfeeaad38c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-22 14:44:23</sys_updated_on><timeline_page/><title>Create New</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-784364389</payload_hash>
+        <record_name>Create New</record_name>
+        <reverted_from/>
+        <source>39327e8a83aa32106c97b5dfeeaad3f4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-22 14:44:23</sys_created_on>
+        <sys_id>6b82971283ee72106c97b5dfeeaad3aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19be629e3240000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-22 14:44:23</sys_updated_on>
+        <type>Module</type>
+        <update_guid>a78297121eee7210c93315a66b9b27a9</update_guid>
+        <update_guid_history>a78297121eee7210c93315a66b9b27a9:-784364389,8a195bcafe2272107fc82705460a05d0:-1366952349</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Create New">e392307e836a36106c97b5dfeeaad32c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-23 16:22:33</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>075de0ca2599491d8baf00678475a301</sys_id>
+        <sys_metadata>eff897ca832272106c97b5dfeeaad38c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create New</sys_name>
+        <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_scope_delete display_value="">298d09c1ed784890a8a5e286d0417fc4</sys_scope_delete>
+        <sys_update_name>sys_app_module_eff897ca832272106c97b5dfeeaad38c</sys_update_name>
+        <sys_update_version display_value="sys_app_module_eff897ca832272106c97b5dfeeaad38c">6b82971283ee72106c97b5dfeeaad3aa</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-23 16:22:33</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

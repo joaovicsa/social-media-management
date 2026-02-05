@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Social Media Management">06690fc6836e32106c97b5dfeeaad328</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Channel</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1121721_social_0_channel</name>
+        <order>1</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-21 20:18:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2e655bc2832272106c97b5dfeeaad3f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Channel</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_update_name>sys_app_module_2e655bc2832272106c97b5dfeeaad3f6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-21 20:18:45</sys_updated_on>
+        <timeline_page/>
+        <title>Channel</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</application>
+        <file_path/>
+        <instance_id>039fe7fbffb46a14c80bf8e4fc4fd955</instance_id>
+        <instance_name>dev329571</instance_name>
+        <name>sys_app_module_2e655bc2832272106c97b5dfeeaad3f6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Social Media Management">06690fc6836e32106c97b5dfeeaad328</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Channel</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_1121721_social_0_channel</name><order>1</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-21 20:18:45</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2e655bc2832272106c97b5dfeeaad3f6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Channel</sys_name><sys_overrides/><sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package><sys_policy/><sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope><sys_update_name>sys_app_module_2e655bc2832272106c97b5dfeeaad3f6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-21 20:18:45</sys_updated_on><timeline_page/><title>Channel</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-616940927</payload_hash>
+        <record_name>Channel</record_name>
+        <reverted_from/>
+        <source>39327e8a83aa32106c97b5dfeeaad3f4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-21 20:18:45</sys_created_on>
+        <sys_id>3b755306832272106c97b5dfeeaad367</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19be235a5380000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-21 20:18:45</sys_updated_on>
+        <type>Module</type>
+        <update_guid>3775530681227210d01908e39aad0a66</update_guid>
+        <update_guid_history>3775530681227210d01908e39aad0a66:-616940927</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Channel">8dd7df0a832272106c97b5dfeeaad357</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-21 20:28:57</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>1895f851160745db8c13e88eb338b3c9</sys_id>
+        <sys_metadata>2e655bc2832272106c97b5dfeeaad3f6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Channel</sys_name>
+        <sys_package display_value="Social Media Management" source="x_1121721_social_0">75327e8a83aa32106c97b5dfeeaad3eb</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Social Media Management">75327e8a83aa32106c97b5dfeeaad3eb</sys_scope>
+        <sys_scope_delete display_value="">298d09c1ed784890a8a5e286d0417fc4</sys_scope_delete>
+        <sys_update_name>sys_app_module_2e655bc2832272106c97b5dfeeaad3f6</sys_update_name>
+        <sys_update_version display_value="sys_app_module_2e655bc2832272106c97b5dfeeaad3f6">3b755306832272106c97b5dfeeaad367</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-21 20:28:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

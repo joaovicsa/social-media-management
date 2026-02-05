@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
     <sys_embedded_help_role action="INSERT_OR_UPDATE">
         <order>100</order>
-        <role display_value="x_1121721_social_0.social_manager" name="x_1121721_social_0.social_manager">4eef6e9a83aa72106c97b5dfeeaad37f</role>
+        <role/>
         <sys_class_name>sys_embedded_help_role</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-01-22 12:13:46</sys_created_on>
